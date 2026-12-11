@@ -1,0 +1,6 @@
+node_modules/
+dist/
+service/.env
+service/data/
+service/dbConfig.json
+npm-debug.log*
